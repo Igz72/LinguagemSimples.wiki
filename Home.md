@@ -9,13 +9,13 @@ O projeto foi desenvolvido de maneira semelhante a indicada nos tutoriais dispon
 * [Gerador de Código](https://github.com/dlucredio/cursocompiladores/blob/master/exemplosCodigo/Compiladores.T%C3%B3pico08.Gera%C3%A7%C3%A3o%20de%20c%C3%B3digo.roteiro.md#demonstra%C3%A7%C3%A3o-1--gerador-de-c%C3%B3digo-c)
 
 As seguintes classes compõem o projeto:
-* `TabelaDeSimbolos`: define a tabela de símbolos e as operações associadas;
-* `Escopos`: adiciona uma pilha de tabelas para permitir a criação de escopos, além de métodos para este gerenciamento;
-* `LinguagemSimplesSemanticoUtils`: contém métodos auxiliáres para a análise semântica;
-* `LinguagemSimplesSemantico`: implementa o analisador semântico revisitando a árvore sintática através da classe `BaseVisitor`, disponibilizada pelo ANTLR;
-* `Java2D`: define uma classe auxiliar para desenhar a imagem;
-* `LinguagemSimplesGerador`: revisita a árvore sintática novamente para gerar a imagem;
-* `MeuErrorListener`: implementa o tratamento dos erros sintáticos (conforme sugerido no fórum de dúvidas da disciplina).
+* `TabelaDeSimbolos` define a tabela de símbolos e as operações associadas;
+* `Escopos` adiciona uma pilha de tabelas para permitir a criação de escopos, além de métodos para este gerenciamento;
+* `LinguagemSimplesSemanticoUtils` contém métodos auxiliáres para a análise semântica;
+* `LinguagemSimplesSemantico` implementa o analisador semântico revisitando a árvore sintática através da classe `BaseVisitor` disponibilizada pelo ANTLR;
+* `Java2D` define uma classe auxiliar para desenhar a imagem;
+* `LinguagemSimplesGerador` revisita a árvore sintática novamente para gerar a imagem;
+* `MeuErrorListener` implementa o tratamento dos erros sintáticos (conforme sugerido no fórum de dúvidas da disciplina).
 
 ## Linguagem
 
