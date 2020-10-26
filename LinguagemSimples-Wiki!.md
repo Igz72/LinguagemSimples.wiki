@@ -1,6 +1,4 @@
-# LinguagemSimples Wiki!
-
-## Desenvolvimento
+# Desenvolvimento
 
 O projeto foi desenvolvido de maneira semelhante a indicada nos tutoriais disponíveis no [repositório da disciplina](https://github.com/dlucredio/cursocompiladores):
 * [Analisador Léxico](https://github.com/dlucredio/cursocompiladores/blob/master/exemplosCodigo/Compiladores.T%C3%B3pico02.An%C3%A1lise%20L%C3%A9xica.roteiro.md#demonstra%C3%A7%C3%A3o-4--analisador-l%C3%A9xico-com-antlr)
@@ -17,11 +15,11 @@ As seguintes classes compõem o projeto:
 * `LinguagemSimplesGerador` revisita a árvore sintática novamente para gerar a imagem;
 * `MeuErrorListener` implementa o tratamento dos erros sintáticos (conforme sugerido no fórum de dúvidas da disciplina).
 
-## Linguagem
+# Linguagem
 
 O objetivo ao desenvolver a LinguagemSimples, além de exercitar os conhecimentos adquiridos na disciplina, foi criar uma ferramenta que permitisse a criação de imagens simples, através de uma linguagem também bastante simples. Essa era uma vontade que eu tinha quando criança, de automatizar a criação de imagens e padrões.
 
-### Estrutura da linguagem
+## Estrutura da linguagem
 
 A LinguagemSimples possue apenas 3 comandos:
 * Declarar;
@@ -33,13 +31,13 @@ E apenas 3 tipos de variáveis:
 * Cor;
 * Número.
 
-### Restrições
+## Restrições
 
 * Todo programa escrito na LinguagemSimples deve possuir uma imagem com o nome `Tela`, que representa o desenho final;
 * Apenas imagens podem receber atribuições;
 * O comando de repetição permite a execução de apenas um comando aninhado.
 
-### Exemplo "Hello World"
+## Exemplo "Hello World"
 
 	cor 102-178-255 azul
 	cor 060-255-060 verde
@@ -61,31 +59,31 @@ E apenas 3 tipos de variáveis:
 	
 		Tela(600X50) = sol
 
-#### Declarar cores
+### Declarar cores
 
 	cor 102-178-255 azul
 
 As cores são declaradas utilizando a palavra-chave `cor`, seguida de 3 números no formato rgb, separados por `-`, seguido por um nome para a cor. Cada número deve estar no intervalo entre 0 e 255.
 
-#### Declarar imagem
+### Declarar imagem
 
 	imagem 100X100 sol
 
 As imagens são declaradas utilizando a palavra-chave `imagem`, seguida de 2 números que representam suas dimensões (largura `X` altura), e um nome para a representar.
 
-#### Repetição
+### Repetição
 
 		repetir (n, 1, 100, 1)
 			repetir (m, 1, 100, 1)
 
 O comando de repetição é formado pela palavra-chave `repetir`, seguida da definição de uma nova variável, seu valor inicial, final, e o quanto ela irá variar a cada iteração.
 
-#### Atribuição
+### Atribuição
 
 				sol(nXm) = amarelo
 
 O comando de atribuição é composto por duas variáveis, sendo que para a primeria é necessário informar a posição inicial onde ocorrerá a atribuição. Durante essa operação os limites da imagem que receberá a atribuição não devem ser extrapolados.
 
-#### Resultado
+### Resultado
 
 ![](https://raw.githubusercontent.com/Igz72/LinguagemSimples/main/exemplos/00-hello_world%20-%20imagem%20gerada.png)
