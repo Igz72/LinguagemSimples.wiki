@@ -86,4 +86,6 @@ O comando de atribuição é composto por duas variáveis, sendo que para a prim
 
 ### Resultado
 
+A imagem a seguir representa o resultado da execução do programa exemplo "Hello World":
+
 ![](https://raw.githubusercontent.com/Igz72/LinguagemSimples/main/exemplos/00-hello_world%20-%20imagem%20gerada.png)
