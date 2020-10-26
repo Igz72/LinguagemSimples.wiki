@@ -61,4 +61,31 @@ E apenas 3 tipos de variáveis:
 	
 		Tela(600X50) = sol
 
+#### Declarar cores
+
+	cor 102-178-255 azul
+
+As cores são declaradas utilizando a palavra-chave `cor`, seguida de 3 números no formato rgb (respectivamente: vermelho, verde e azul. Cada número deve estar no intervalo entre 0 e 255) e separados por `-`, seguido por um nome para a cor.
+
+#### Declarar imagem
+
+	imagem 100X100 sol
+
+As imagens são declaradas utilizando a palavra-chave `imagem`, seguida de 2 números que representam suas dimensões (largura `X` altura), e um nome para representá-la.
+
+#### Repetição
+
+		repetir (n, 1, 100, 1)
+			repetir (m, 1, 100, 1)
+
+O comando de repetição é formado pela palavra-chave `repetir`, seguida da definição de uma nova variável, seu valor inicial, final, e o quanto irá variar a cada iteração.
+
+#### Atribuição
+
+				sol(nXm) = amarelo
+
+O comando de atribuição é composto por duas variáveis, sendo que para a primeria é necessário informar a posição inicial onde ocorrerá a atribuição. Durante essa operação os limites da imagem que receberá a atribuição não devem ser extrapolados.
+
+#### Resultado
+
 ![](https://raw.githubusercontent.com/Igz72/LinguagemSimples/main/exemplos/00-hello_world%20-%20imagem%20gerada.png)
