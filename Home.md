@@ -65,20 +65,20 @@ E apenas 3 tipos de variáveis:
 
 	cor 102-178-255 azul
 
-As cores são declaradas utilizando a palavra-chave `cor`, seguida de 3 números no formato rgb (respectivamente: vermelho, verde e azul. Cada número deve estar no intervalo entre 0 e 255) e separados por `-`, seguido por um nome para a cor.
+As cores são declaradas utilizando a palavra-chave `cor`, seguida de 3 números no formato rgb, separados por `-`, seguido por um nome para a cor. Cada número deve estar no intervalo entre 0 e 255.
 
 #### Declarar imagem
 
 	imagem 100X100 sol
 
-As imagens são declaradas utilizando a palavra-chave `imagem`, seguida de 2 números que representam suas dimensões (largura `X` altura), e um nome para representá-la.
+As imagens são declaradas utilizando a palavra-chave `imagem`, seguida de 2 números que representam suas dimensões (largura `X` altura), e um nome para a representar.
 
 #### Repetição
 
 		repetir (n, 1, 100, 1)
 			repetir (m, 1, 100, 1)
 
-O comando de repetição é formado pela palavra-chave `repetir`, seguida da definição de uma nova variável, seu valor inicial, final, e o quanto irá variar a cada iteração.
+O comando de repetição é formado pela palavra-chave `repetir`, seguida da definição de uma nova variável, seu valor inicial, final, e o quanto ela irá variar a cada iteração.
 
 #### Atribuição
 
